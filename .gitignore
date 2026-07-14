@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Secrets — never commit your API key
+.env
+.env.*
+
+# Your own listing exports and generated output (keep the example files)
+*-optimized.csv
+*-llm-optimized.csv
+!example-items-optimized.csv
+
+# OS noise
+.DS_Store
+Thumbs.db
